@@ -1,0 +1,76 @@
+{
+ "actions": [],
+ "creation": "2018-04-19 00:19:12.128523",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "manpower__used",
+  "no_of_workers",
+  "hours_factory",
+  "hours_site",
+  "rate",
+  "amount",
+  "project"
+ ],
+ "fields": [
+  {
+   "fieldname": "manpower__used",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Manpower  Used"
+  },
+  {
+   "default": "0",
+   "fieldname": "hours_factory",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Hours Factory"
+  },
+  {
+   "default": "0",
+   "fieldname": "hours_site",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Hours Site"
+  },
+  {
+   "default": "0",
+   "fieldname": "rate",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Rate"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amount"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "default": "1",
+   "fieldname": "no_of_workers",
+   "fieldtype": "Int",
+   "label": "No of Workers"
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2023-08-15 20:55:31.292326",
+ "modified_by": "Administrator",
+ "module": "Golden Link",
+ "name": "Job Card Manpower",
+ "owner": "Administrator",
+ "permissions": [],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

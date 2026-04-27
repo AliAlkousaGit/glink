@@ -1,0 +1,60 @@
+{
+ "actions": [],
+ "creation": "2018-04-19 00:21:24.804673",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "materials",
+  "rate",
+  "qty",
+  "amount",
+  "project"
+ ],
+ "fields": [
+  {
+   "fieldname": "materials",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Materials",
+   "options": "Item"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Rate"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amount"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Qty"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2021-09-29 12:57:49.708424",
+ "modified_by": "Administrator",
+ "module": "Golden Link",
+ "name": "Job Card Material",
+ "owner": "Administrator",
+ "permissions": [],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}
